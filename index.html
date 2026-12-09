@@ -1,64 +1,183 @@
 
 <!DOCTYPE html>
 <html lang="en">
-<<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1128575963333811');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1128575963333811&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->>
+<head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mukul King</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Mukul Bhai</title>
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:#050505;color:white;font-family:Arial,sans-serif;text-align:center}
-.container{max-width:860px;margin:auto;padding:45px 20px;background:radial-gradient(ellipse,#181600,#050505);min-height:100vh}
-.profile{width:300px;height:300px;max-width:75vw;max-height:75vw;border-radius:50%;border:8px solid #b5ff00;object-fit:cover;box-shadow:0 0 35px #aaff00;margin-bottom:55px}
-h1{color:#ffc400;font-size:clamp(35px,7vw,65px);margin-bottom:25px}
-.members{color:#ffc400;font-size:clamp(22px,4vw,38px);font-weight:bold;margin-bottom:50px}
-.pills{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin-bottom:60px}
-.pill{padding:15px 25px;border:2px solid #ffca28;border-radius:50px;color:#ffc400;font-size:20px;font-weight:bold}
-.red{border-color:#ff321f;color:#ff432c}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:60px}
-.stat{background:#101010;border:2px solid #282828;border-radius:25px;padding:35px 5px}
-.stat h2{color:#ffc400;font-size:clamp(24px,5vw,40px);margin-bottom:22px}
-.stat p{color:#999;font-size:18px}
-.stat:nth-child(2){border-color:#72252a}
-.stat:nth-child(2) h2{color:#ff454f}
-.telegram{display:block;text-decoration:none;background:linear-gradient(100deg,#198b37,#d9232e);color:white;font-size:clamp(22px,5vw,40px);font-weight:bold;padding:38px 8px;border-radius:35px;margin-bottom:75px}
-.features{border:2px solid #393939;border-radius:35px;padding:40px 5px;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-.emoji{font-size:35px;margin-bottom:20px}
-.feature p{color:#aaa;font-size:16px}
-@media(max-width:480px){
-.stat{padding:28px 3px}
-.stat p{font-size:14px}
-.pill{font-size:17px;padding:13px 17px}
-.telegram{padding:30px 5px}
-.emoji{font-size:28px}
-.feature p{font-size:13px}
+* {
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+body {
+ background:#050505;
+ color:white;
+ font-family:Arial,sans-serif;
+}
+
+.container {
+ width:100%;
+ max-width:500px;
+ min-height:100svh;
+ margin:auto;
+ padding:12px 16px;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:space-evenly;
+ background:radial-gradient(ellipse,#181600,#050505);
+ overflow:hidden;
+}
+
+.profile {
+ width:clamp(105px,27vw,155px);
+ height:clamp(105px,27vw,155px);
+ border-radius:50%;
+ border:5px solid #b5ff00;
+ object-fit:cover;
+ box-shadow:0 0 22px #aaff00;
+}
+
+h1 {
+ color:#ffc400;
+ font-size:clamp(27px,8vw,38px);
+ margin-top:5px;
+}
+
+.members {
+ color:#ffc400;
+ font-size:clamp(17px,5vw,23px);
+ font-weight:bold;
+ margin-top:5px;
+}
+
+.pills {
+ display:flex;
+ justify-content:center;
+ gap:10px;
+ margin:8px 0;
+ flex-wrap:wrap;
+}
+
+.pill {
+ padding:9px 15px;
+ border:1px solid #ffca28;
+ border-radius:30px;
+ color:#ffc400;
+ font-size:14px;
+ font-weight:bold;
+}
+
+.red {
+ border-color:#ff321f;
+ color:#ff432c;
+}
+
+.stats {
+ width:100%;
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:9px;
+ margin:8px 0;
+}
+
+.stat {
+ background:#101010;
+ border:1px solid #333;
+ border-radius:17px;
+ padding:17px 3px;
+ text-align:center;
+}
+
+.stat h2 {
+ color:#ffc400;
+ font-size:clamp(19px,6vw,26px);
+ margin-bottom:9px;
+}
+
+.stat p {
+ color:#aaa;
+ font-size:13px;
+}
+
+.stat:nth-child(2) {
+ border-color:#72252a;
+}
+
+.stat:nth-child(2) h2 {
+ color:#ff454f;
+}
+
+.telegram {
+ width:100%;
+ display:block;
+ text-decoration:none;
+ text-align:center;
+ background:linear-gradient(100deg,#198b37,#d9232e);
+ color:white;
+ font-size:clamp(19px,5.5vw,25px);
+ font-weight:bold;
+ padding:17px 5px;
+ border-radius:18px;
+ margin:10px 0;
+}
+
+.features {
+ width:100%;
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ border:1px solid #393939;
+ border-radius:18px;
+ padding:15px 5px;
+ text-align:center;
+}
+
+.emoji {
+ font-size:23px;
+ margin-bottom:8px;
+}
+
+.feature p {
+ color:#aaa;
+ font-size:11px;
+}
+
+@media(max-height:700px) {
+ .container {
+  padding:6px 13px;
+ }
+ .profile {
+  width:95px;
+  height:95px;
+ }
+ .stat {
+  padding:12px 2px;
+ }
+ .telegram {
+  padding:13px 5px;
+  margin:5px 0;
+ }
+ .features {
+  padding:10px 4px;
+ }
 }
 </style>
 </head>
+
 <body>
 <div class="container">
 
-<img src="img_5404.jpeg" class="profile" alt="Mukul">
+<img src="IMG_5404.jpeg" class="profile" alt="Mukul">
 
-<h1>🏏 Mukul bhai</h1>
+<h1>🏏 MUKUL KING</h1>
 
-<div class="members">👥 21K+ Active Members</div>
+<div class="members">
+👥 21K+ Active Members
+</div>
 
 <div class="pills">
 <div class="pill">🏆 Elite Analyst</div>
@@ -70,17 +189,21 @@ h1{color:#ffc400;font-size:clamp(35px,7vw,65px);margin-bottom:25px}
 <h2>25,892</h2>
 <p>Match Tips</p>
 </div>
+
 <div class="stat">
 <h2>94%</h2>
 <p>Win Rate</p>
 </div>
+
 <div class="stat">
 <h2>4.9★</h2>
 <p>Rating</p>
 </div>
 </div>
 
-<a class="telegram" href="https://t.me/+CvK0KvhacYA1YTg1">
+<a class="telegram"
+href="https://t.me/+CvK0KvhacYA1YTg1"
+target="_blank">
 ✈️ Join Telegram Channel
 </a>
 
@@ -89,14 +212,17 @@ h1{color:#ffc400;font-size:clamp(35px,7vw,65px);margin-bottom:25px}
 <div class="emoji">🟢</div>
 <p>Verified</p>
 </div>
+
 <div class="feature">
 <div class="emoji">🔒</div>
 <p>Secure</p>
 </div>
+
 <div class="feature">
 <div class="emoji">📈</div>
 <p>Profitable</p>
 </div>
+
 <div class="feature">
 <div class="emoji">⭐</div>
 <p>Top Rated</p>
