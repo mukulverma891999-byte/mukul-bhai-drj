@@ -1,250 +1,496 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
-<<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1128575963333811');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1128575963333811&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->>
+<head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-<title>Mukul Bhai</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#101a32">
+<meta name="description" content=" Mukul bhai Official Match Hub - Cricket and Tennis Match Analysis">
+<title>Mukul bhai  | Official Match Hub</title>
 
 <style>
 * {
- margin:0;
- padding:0;
- box-sizing:border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    background: #ffffff;
+    color: #111b31;
 }
 
 body {
- background:#050505;
- color:white;
- font-family:Arial,sans-serif;
+    overflow: hidden;
 }
 
-.container {
- width:100%;
- max-width:500px;
- min-height:100svh;
- margin:auto;
- padding:12px 16px;
- display:flex;
- flex-direction:column;
- align-items:center;
- justify-content:space-evenly;
- background:radial-gradient(ellipse,#181600,#050505);
- overflow:hidden;
+.page {
+    width: 100%;
+    max-width: 560px;
+    height: 100vh;
+    height: 100dvh;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: #fff;
+    padding-bottom: env(safe-area-inset-bottom);
 }
 
-.profile {
- width:clamp(105px,27vw,155px);
- height:clamp(105px,27vw,155px);
- border-radius:50%;
- border:5px solid #b5ff00;
- object-fit:cover;
- box-shadow:0 0 22px #aaff00;
+/* HEADER */
+
+.hero {
+    height: 22%;
+    min-height: 110px;
+    flex-shrink: 0;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    color: #fff;
+    background:
+        radial-gradient(circle at 50% 110%, rgba(227,164,35,.4), transparent 40%),
+        linear-gradient(125deg, #07152d, #172e55, #07152d);
 }
 
-h1 {
- color:#ffc400;
- font-size:clamp(27px,8vw,38px);
- margin-top:5px;
+.hero::before {
+    content: "AKASH";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%) rotate(-7deg);
+    font-size: clamp(75px, 19vw, 145px);
+    font-weight: 1000;
+    font-style: italic;
+    letter-spacing: -5px;
+    color: transparent;
+    -webkit-text-stroke: 2px rgba(245,190,66,.5);
+    white-space: nowrap;
 }
 
-.members {
- color:#ffc400;
- font-size:clamp(17px,5vw,23px);
- font-weight:bold;
- margin-top:5px;
+.hero-content {
+    position: relative;
+    z-index: 1;
+    margin-top: 10px;
+    text-shadow: 0 2px 8px #0008;
 }
 
-.pills {
- display:flex;
- justify-content:center;
- gap:10px;
- margin:8px 0;
- flex-wrap:wrap;
+.hero h1 {
+    font-size: 30px;
+    font-weight: 900;
 }
 
-.pill {
- padding:9px 15px;
- border:1px solid #ffca28;
- border-radius:30px;
- color:#ffc400;
- font-size:14px;
- font-weight:bold;
+.hero p {
+    font-size: 17px;
+    margin-top: 7px;
+    color: #e5eaf4;
 }
 
-.red {
- border-color:#ff321f;
- color:#ff432c;
+/* MAIN CONTENT */
+
+.content {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 5% 7px;
 }
 
-.stats {
- width:100%;
- display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:9px;
- margin:8px 0;
+/* LOGO */
+
+.logo {
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+    margin-top: -48px;
+    z-index: 2;
+    border-radius: 50%;
+    border: 5px solid #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at 35% 25%, #ffe58c, #c78309 43%, #111827 72%);
+    box-shadow: 0 5px 18px #15233b35;
 }
 
-.stat {
- background:#101010;
- border:1px solid #333;
- border-radius:17px;
- padding:17px 3px;
- text-align:center;
+.logo-inner {
+    width: 88%;
+    height: 88%;
+    border: 2px solid #f8d66e;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #ffc943;
+    line-height: .95;
+    text-shadow: 1px 2px 2px #000;
+    background: linear-gradient(145deg, #151b2d, #050811);
 }
 
-.stat h2 {
- color:#ffc400;
- font-size:clamp(19px,6vw,26px);
- margin-bottom:9px;
+.logo-inner .symbol {
+    font-size: 18px;
 }
 
-.stat p {
- color:#aaa;
- font-size:13px;
+.logo-inner strong {
+    font-size: 20px;
+    font-style: italic;
 }
 
-.stat:nth-child(2) {
- border-color:#72252a;
+.logo-inner em {
+    font-size: 17px;
+    font-weight: 900;
+    color: white;
 }
 
-.stat:nth-child(2) h2 {
- color:#ff454f;
+/* PROFILE */
+
+.identity {
+    text-align: center;
+    margin-top: 8px;
+}
+
+.identity h2 {
+    font-size: 27px;
+    font-weight: 900;
+}
+
+.verified {
+    color: #111b31;
+}
+
+.identity p {
+    margin-top: 4px;
+    color: #657185;
+    font-weight: 650;
+    font-size: 17px;
+}
+
+/* COMMUNITY */
+
+.community {
+    margin-top: 10px;
+    padding: 7px 15px;
+    border-radius: 30px;
+    background: #f2f5f8;
+    border: 1px solid #e0e5eb;
+    color: #364154;
+    font-weight: 700;
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+.disclaimer {
+    margin: 8px 0 12px;
+    text-align: center;
+    color: #929cac;
+    font-size: 13px;
+}
+
+/* TELEGRAM BUTTON */
+
+.join {
+    width: 100%;
+    min-height: 68px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 11px 16px;
+    border-radius: 20px;
+    color: white;
+    text-decoration: none;
+    background: linear-gradient(110deg, #24a5d7, #209bd0);
+    box-shadow: 0 5px 13px rgba(32,155,208,.18);
+    transition: .2s;
+}
+
+.join:active {
+    transform: scale(.98);
 }
 
 .telegram {
- width:100%;
- display:block;
- text-decoration:none;
- text-align:center;
- background:linear-gradient(100deg,#198b37,#d9232e);
- color:white;
- font-size:clamp(19px,5.5vw,25px);
- font-weight:bold;
- padding:17px 5px;
- border-radius:18px;
- margin:10px 0;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    background: rgba(255,255,255,.2);
 }
 
-.features {
- width:100%;
- display:grid;
- grid-template-columns:repeat(4,1fr);
- border:1px solid #393939;
- border-radius:18px;
- padding:15px 5px;
- text-align:center;
+.telegram svg {
+    width: 30px;
+    height: 30px;
+    fill: white;
 }
 
-.emoji {
- font-size:23px;
- margin-bottom:8px;
+.join-text {
+    flex: 1;
+    min-width: 0;
 }
 
-.feature p {
- color:#aaa;
- font-size:11px;
+.join-text strong {
+    display: block;
+    font-size: clamp(16px, 4.7vw, 22px);
+    font-weight: 900;
 }
 
-@media(max-height:700px) {
- .container {
-  padding:6px 13px;
- }
- .profile {
-  width:95px;
-  height:95px;
- }
- .stat {
-  padding:12px 2px;
- }
- .telegram {
-  padding:13px 5px;
-  margin:5px 0;
- }
- .features {
-  padding:10px 4px;
- }
+.join-text small {
+    display: block;
+    margin-top: 4px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.arrow {
+    font-size: 30px;
+    line-height: 1;
+}
+
+/* LIVE ALERT */
+
+.live {
+    width: 100%;
+    margin-top: 12px;
+    padding: 11px 12px;
+    border-radius: 15px;
+    text-align: center;
+    color: #fff;
+    background: #101a30;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+/* LEARNING BOX */
+
+.learn {
+    width: 100%;
+    margin-top: 12px;
+    padding: 13px 16px;
+    border: 1px solid #e0e4e9;
+    border-radius: 19px;
+    background: #f8f9fb;
+}
+
+.learn h3 {
+    margin-bottom: 7px;
+    font-size: 19px;
+    font-weight: 900;
+}
+
+.learn ul {
+    padding-left: 20px;
+    color: #4d586a;
+}
+
+.learn li {
+    padding: 3px 0;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* FOOTER */
+
+footer {
+    margin-top: auto;
+    padding-top: 9px;
+    text-align: center;
+    color: #7b8798;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+footer a {
+    color: #68758a;
+    text-decoration: none;
+    font-weight: 650;
+}
+
+.copy {
+    display: block;
+    margin-top: 6px;
+    color: #9aa4b2;
+}
+
+/* SMALL MOBILE SCREENS */
+
+@media (max-height: 700px) {
+    .hero {
+        height: 19%;
+        min-height: 95px;
+    }
+
+    .logo {
+        width: 76px;
+        height: 76px;
+        margin-top: -38px;
+    }
+
+    .identity {
+        margin-top: 5px;
+    }
+
+    .identity h2 {
+        font-size: 23px;
+    }
+
+    .identity p {
+        font-size: 14px;
+    }
+
+    .community {
+        margin-top: 7px;
+        padding: 5px 11px;
+        font-size: 13px;
+    }
+
+    .disclaimer {
+        margin: 5px 0 8px;
+        font-size: 11px;
+    }
+
+    .join {
+        min-height: 57px;
+        padding: 8px 12px;
+    }
+
+    .telegram {
+        width: 40px;
+        height: 40px;
+    }
+
+    .join-text strong {
+        font-size: 18px;
+    }
+
+    .join-text small {
+        font-size: 13px;
+    }
+
+    .live, .learn {
+        margin-top: 8px;
+    }
+
+    .learn {
+        padding: 8px 12px;
+    }
+
+    .learn h3 {
+        font-size: 16px;
+    }
+
+    .learn li {
+        font-size: 13px;
+        padding: 1px 0;
+    }
+
+    footer {
+        padding-top: 5px;
+        font-size: 12px;
+    }
+}
+
+@media (max-height: 610px) {
+    .disclaimer {
+        display: none;
+    }
+
+    .learn {
+        padding: 6px 10px;
+    }
+
+    .learn li:last-child {
+        display: none;
+    }
 }
 </style>
 </head>
 
 <body>
-<div class="container">
 
-<img src="IMG_5404.jpeg" class="profile" alt="Mukul">
+<main class="page">
 
-<h1>🏏 MUKUL KING</h1>
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Akash Bhai</h1>
+            <p>Official Match Hub</p>
+        </div>
+    </header>
 
-<div class="members">
-👥 21K+ Active Members
-</div>
+    <section class="content">
 
-<div class="pills">
-<div class="pill">🏆 Elite Analyst</div>
-<div class="pill red">⚡ Live Updates</div>
-</div>
+        <div class="logo">
+            <div class="logo-inner">
+                <span class="symbol">♆</span>
+                <strong>Akash</strong>
+                <em>Bhai</em>
+            </div>
+        </div>
 
-<div class="stats">
-<div class="stat">
-<h2>25,892</h2>
-<p>Match Tips</p>
-</div>
+        <div class="identity">
+            <h2>Akash Bhai <span class="verified">✓</span></h2>
+            <p>Cricket &amp; Tennis Match Analysis</p>
+        </div>
 
-<div class="stat">
-<h2>94%</h2>
-<p>Win Rate</p>
-</div>
+        <div class="community">
+            🏆 50K+ Community &nbsp;•&nbsp; Daily Insights
+        </div>
 
-<div class="stat">
-<h2>4.9★</h2>
-<p>Rating</p>
-</div>
-</div>
+        <p class="disclaimer">
+            For informational &amp; educational purposes only
+        </p>
 
-<a class="telegram"
-href="https://t.me/+CvK0KvhacYA1YTg1"
-target="_blank">
-✈️ Join Telegram Channel
-</a>
+        <a class="join"
+           href="https://t.me/+FLs6oRcGkFU2Y2Zl"
+           target="_blank"
+           rel="noopener noreferrer">
 
-<div class="features">
-<div class="feature">
-<div class="emoji">🟢</div>
-<p>Verified</p>
-</div>
+            <span class="telegram">
+                <svg viewBox="0 0 24 24">
+                    <path d="M21.7 4.3 18.5 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6 13.5l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.4 3c.9-.3 1.7.2 1.3 1.3Z"/>
+                </svg>
+            </span>
 
-<div class="feature">
-<div class="emoji">🔒</div>
-<p>Secure</p>
-</div>
+            <span class="join-text">
+                <strong>JOIN TELEGRAM NOW</strong>
+                <small>Daily Match Analysis • Free</small>
+            </span>
 
-<div class="feature">
-<div class="emoji">📈</div>
-<p>Profitable</p>
-</div>
+            <span class="arrow">›</span>
+        </a>
 
-<div class="feature">
-<div class="emoji">⭐</div>
-<p>Top Rated</p>
-</div>
-</div>
+        <div class="live">
+            🔥 LIVE: Next Match Preview Ready • Join Now for Instant Alerts!
+        </div>
 
-</div>
+        <section class="learn">
+            <h3>What You Will Learn</h3>
+            <ul>
+                <li>How to Read Pitch Report</li>
+                <li>Pre-Match Analysis Method</li>
+                <li>Team Form &amp; Conditions</li>
+            </ul>
+        </section>
+
+        <footer>
+            <a href="#">Privacy Policy</a>
+            &nbsp; | &nbsp;
+            <a href="#">Advertiser</a>
+            <span class="copy">© 2026 Akash Bhai</span>
+        </footer>
+
+    </section>
+
+</main>
+
 </body>
 </html>
