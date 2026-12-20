@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,376 +7,268 @@
 <meta name="theme-color" content="#101a32">
 <title>Mukul | Official Match Hub</title>
 
+<!-- META PIXEL CODE -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1232420279453136');
+fbq('track', 'PageView');
+</script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1232420279453136&ev=PageView&noscript=1"/>
+</noscript>
+<!-- END META PIXEL CODE -->
+
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+*{margin:0;padding:0;box-sizing:border-box}
+
+html,body{
+width:100%;
+height:100%;
+font-family:Arial,sans-serif;
+background:#fff;
+color:#111b31;
 }
 
-html, body {
-    width: 100%;
-    height: 100%;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-    background: #fff;
-    color: #111b31;
+body{overflow:hidden}
+
+.page{
+width:100%;
+max-width:560px;
+height:100vh;
+height:100dvh;
+margin:auto;
+display:flex;
+flex-direction:column;
+overflow:hidden;
+background:#fff;
+padding-bottom:env(safe-area-inset-bottom);
 }
 
-body {
-    overflow: hidden;
+.hero{
+height:22%;
+min-height:110px;
+flex-shrink:0;
+position:relative;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+overflow:hidden;
+color:#fff;
+background:
+radial-gradient(circle at 50% 110%,rgba(227,164,35,.4),transparent 40%),
+linear-gradient(125deg,#07152d,#172e55,#07152d);
 }
 
-.page {
-    width: 100%;
-    max-width: 560px;
-    height: 100vh;
-    height: 100dvh;
-    margin: auto;
-    display: flex;
-    flex-direction: column;
-    overflow: hidden;
-    background: #fff;
-    padding-bottom: env(safe-area-inset-bottom);
+.hero::before{
+content:"MUKUL";
+position:absolute;
+left:50%;
+top:50%;
+transform:translate(-50%,-50%) rotate(-7deg);
+font-size:clamp(75px,19vw,145px);
+font-weight:1000;
+font-style:italic;
+letter-spacing:-5px;
+color:transparent;
+-webkit-text-stroke:2px rgba(245,190,66,.5);
+white-space:nowrap;
 }
 
-/* HEADER */
-
-.hero {
-    height: 22%;
-    min-height: 110px;
-    flex-shrink: 0;
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    overflow: hidden;
-    color: #fff;
-    background:
-        radial-gradient(circle at 50% 110%, rgba(227,164,35,.4), transparent 40%),
-        linear-gradient(125deg, #07152d, #172e55, #07152d);
+.hero-content{
+position:relative;
+z-index:1;
+margin-top:10px;
+text-shadow:0 2px 8px #0008;
 }
 
-.hero::before {
-    content: "MUKUL";
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    transform: translate(-50%, -50%) rotate(-7deg);
-    font-size: clamp(75px, 19vw, 145px);
-    font-weight: 1000;
-    font-style: italic;
-    letter-spacing: -5px;
-    color: transparent;
-    -webkit-text-stroke: 2px rgba(245,190,66,.5);
-    white-space: nowrap;
+.hero h1{font-size:30px;font-weight:900}
+.hero p{font-size:17px;margin-top:7px;color:#e5eaf4}
+
+.content{
+flex:1;
+min-height:0;
+display:flex;
+flex-direction:column;
+align-items:center;
+padding:0 5% 7px;
 }
 
-.hero-content {
-    position: relative;
-    z-index: 1;
-    margin-top: 10px;
-    text-shadow: 0 2px 8px #0008;
+.profile-image{
+width:100px;
+height:100px;
+flex-shrink:0;
+margin-top:-48px;
+z-index:2;
+border-radius:50%;
+border:5px solid white;
+object-fit:cover;
+background:#f2f2f2;
+box-shadow:0 5px 18px #15233b35;
 }
 
-.hero h1 {
-    font-size: 30px;
-    font-weight: 900;
+.identity{
+text-align:center;
+margin-top:8px;
 }
 
-.hero p {
-    font-size: 17px;
-    margin-top: 7px;
-    color: #e5eaf4;
+.identity h2{font-size:27px;font-weight:900}
+.identity p{
+margin-top:4px;
+color:#657185;
+font-weight:650;
+font-size:17px;
 }
 
-/* MAIN CONTENT */
-
-.content {
-    flex: 1;
-    min-height: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 0 5% 7px;
+.community{
+margin-top:10px;
+padding:7px 15px;
+border-radius:30px;
+background:#f2f5f8;
+border:1px solid #e0e5eb;
+color:#364154;
+font-weight:700;
+font-size:15px;
+white-space:nowrap;
 }
 
-/* PROFILE IMAGE */
-
-.profile-image {
-    width: 100px;
-    height: 100px;
-    flex-shrink: 0;
-    margin-top: -48px;
-    z-index: 2;
-    border-radius: 50%;
-    border: 5px solid white;
-    object-fit: cover;
-    background: #f2f2f2;
-    box-shadow: 0 5px 18px #15233b35;
+.disclaimer{
+margin:8px 0 12px;
+text-align:center;
+color:#929cac;
+font-size:13px;
 }
 
-/* PROFILE DETAILS */
-
-.identity {
-    text-align: center;
-    margin-top: 8px;
+.join{
+width:100%;
+min-height:68px;
+flex-shrink:0;
+display:flex;
+align-items:center;
+gap:13px;
+padding:11px 16px;
+border-radius:20px;
+color:white;
+text-decoration:none;
+background:linear-gradient(110deg,#24a5d7,#209bd0);
+box-shadow:0 5px 13px rgba(32,155,208,.18);
+transition:.2s;
 }
 
-.identity h2 {
-    font-size: 27px;
-    font-weight: 900;
+.join:active{transform:scale(.98)}
+
+.telegram{
+width:48px;
+height:48px;
+flex-shrink:0;
+border-radius:14px;
+display:grid;
+place-items:center;
+background:rgba(255,255,255,.2);
 }
 
-.verified {
-    color: #111b31;
+.telegram svg{width:30px;height:30px;fill:white}
+
+.join-text{flex:1;min-width:0}
+.join-text strong{
+display:block;
+font-size:clamp(16px,4.7vw,22px);
+font-weight:900;
 }
 
-.identity p {
-    margin-top: 4px;
-    color: #657185;
-    font-weight: 650;
-    font-size: 17px;
+.join-text small{
+display:block;
+margin-top:4px;
+font-size:15px;
+font-weight:600;
 }
 
-/* COMMUNITY */
+.arrow{font-size:30px;line-height:1}
 
-.community {
-    margin-top: 10px;
-    padding: 7px 15px;
-    border-radius: 30px;
-    background: #f2f5f8;
-    border: 1px solid #e0e5eb;
-    color: #364154;
-    font-weight: 700;
-    font-size: 15px;
-    white-space: nowrap;
+.live{
+width:100%;
+margin-top:12px;
+padding:11px 12px;
+border-radius:15px;
+text-align:center;
+color:#fff;
+background:#101a30;
+font-size:15px;
+font-weight:700;
+line-height:1.3;
 }
 
-.disclaimer {
-    margin: 8px 0 12px;
-    text-align: center;
-    color: #929cac;
-    font-size: 13px;
+.learn{
+width:100%;
+margin-top:12px;
+padding:13px 16px;
+border:1px solid #e0e4e9;
+border-radius:19px;
+background:#f8f9fb;
 }
 
-/* TELEGRAM BUTTON */
-
-.join {
-    width: 100%;
-    min-height: 68px;
-    flex-shrink: 0;
-    display: flex;
-    align-items: center;
-    gap: 13px;
-    padding: 11px 16px;
-    border-radius: 20px;
-    color: white;
-    text-decoration: none;
-    background: linear-gradient(110deg, #24a5d7, #209bd0);
-    box-shadow: 0 5px 13px rgba(32,155,208,.18);
-    transition: .2s;
+.learn h3{
+margin-bottom:7px;
+font-size:19px;
+font-weight:900;
 }
 
-.join:active {
-    transform: scale(.98);
+.learn ul{padding-left:20px;color:#4d586a}
+.learn li{padding:3px 0;font-size:15px;font-weight:600}
+
+footer{
+margin-top:auto;
+padding-top:9px;
+text-align:center;
+color:#7b8798;
+font-size:14px;
+flex-shrink:0;
 }
 
-.telegram {
-    width: 48px;
-    height: 48px;
-    flex-shrink: 0;
-    border-radius: 14px;
-    display: grid;
-    place-items: center;
-    background: rgba(255,255,255,.2);
+footer a{
+color:#68758a;
+text-decoration:none;
+font-weight:650;
 }
 
-.telegram svg {
-    width: 30px;
-    height: 30px;
-    fill: white;
+.copy{
+display:block;
+margin-top:6px;
+color:#9aa4b2;
 }
 
-.join-text {
-    flex: 1;
-    min-width: 0;
+@media(max-height:700px){
+.hero{height:19%;min-height:95px}
+.profile-image{width:76px;height:76px;margin-top:-38px}
+.identity{margin-top:5px}
+.identity h2{font-size:23px}
+.identity p{font-size:14px}
+.community{margin-top:7px;padding:5px 11px;font-size:13px}
+.disclaimer{margin:5px 0 8px;font-size:11px}
+.join{min-height:57px;padding:8px 12px}
+.telegram{width:40px;height:40px}
+.join-text strong{font-size:18px}
+.join-text small{font-size:13px}
+.live,.learn{margin-top:8px}
+.learn{padding:8px 12px}
+.learn h3{font-size:16px}
+.learn li{font-size:13px;padding:1px 0}
+footer{padding-top:5px;font-size:12px}
 }
 
-.join-text strong {
-    display: block;
-    font-size: clamp(16px, 4.7vw, 22px);
-    font-weight: 900;
-}
-
-.join-text small {
-    display: block;
-    margin-top: 4px;
-    font-size: 15px;
-    font-weight: 600;
-}
-
-.arrow {
-    font-size: 30px;
-    line-height: 1;
-}
-
-/* LIVE ALERT */
-
-.live {
-    width: 100%;
-    margin-top: 12px;
-    padding: 11px 12px;
-    border-radius: 15px;
-    text-align: center;
-    color: #fff;
-    background: #101a30;
-    font-size: 15px;
-    font-weight: 700;
-    line-height: 1.3;
-}
-
-/* LEARNING BOX */
-
-.learn {
-    width: 100%;
-    margin-top: 12px;
-    padding: 13px 16px;
-    border: 1px solid #e0e4e9;
-    border-radius: 19px;
-    background: #f8f9fb;
-}
-
-.learn h3 {
-    margin-bottom: 7px;
-    font-size: 19px;
-    font-weight: 900;
-}
-
-.learn ul {
-    padding-left: 20px;
-    color: #4d586a;
-}
-
-.learn li {
-    padding: 3px 0;
-    font-size: 15px;
-    font-weight: 600;
-}
-
-/* FOOTER */
-
-footer {
-    margin-top: auto;
-    padding-top: 9px;
-    text-align: center;
-    color: #7b8798;
-    font-size: 14px;
-    flex-shrink: 0;
-}
-
-footer a {
-    color: #68758a;
-    text-decoration: none;
-    font-weight: 650;
-}
-
-.copy {
-    display: block;
-    margin-top: 6px;
-    color: #9aa4b2;
-}
-
-/* MOBILE RESPONSIVE */
-
-@media (max-height: 700px) {
-    .hero {
-        height: 19%;
-        min-height: 95px;
-    }
-
-    .profile-image {
-        width: 76px;
-        height: 76px;
-        margin-top: -38px;
-    }
-
-    .identity {
-        margin-top: 5px;
-    }
-
-    .identity h2 {
-        font-size: 23px;
-    }
-
-    .identity p {
-        font-size: 14px;
-    }
-
-    .community {
-        margin-top: 7px;
-        padding: 5px 11px;
-        font-size: 13px;
-    }
-
-    .disclaimer {
-        margin: 5px 0 8px;
-        font-size: 11px;
-    }
-
-    .join {
-        min-height: 57px;
-        padding: 8px 12px;
-    }
-
-    .telegram {
-        width: 40px;
-        height: 40px;
-    }
-
-    .join-text strong {
-        font-size: 18px;
-    }
-
-    .join-text small {
-        font-size: 13px;
-    }
-
-    .live, .learn {
-        margin-top: 8px;
-    }
-
-    .learn {
-        padding: 8px 12px;
-    }
-
-    .learn h3 {
-        font-size: 16px;
-    }
-
-    .learn li {
-        font-size: 13px;
-        padding: 1px 0;
-    }
-
-    footer {
-        padding-top: 5px;
-        font-size: 12px;
-    }
-}
-
-@media (max-height: 610px) {
-    .disclaimer {
-        display: none;
-    }
-
-    .learn {
-        padding: 6px 10px;
-    }
-
-    .learn li:last-child {
-        display: none;
-    }
+@media(max-height:610px){
+.disclaimer{display:none}
+.learn{padding:6px 10px}
+.learn li:last-child{display:none}
 }
 </style>
 </head>
@@ -386,77 +277,72 @@ footer a {
 
 <main class="page">
 
-    <header class="hero">
-        <div class="hero-content">
-            <h1>Mukul</h1>
-            <p>Official Match Hub</p>
-        </div>
-    </header>
+<header class="hero">
+<div class="hero-content">
+<h1>Mukul</h1>
+<p>Official Match Hub</p>
+</div>
+</header>
 
-    <section class="content">
+<section class="content">
 
-        <!-- YOUR PROFILE IMAGE -->
-        <img
-            src="IMG_5404.jpeg"
-            alt="Mukul Profile"
-            class="profile-image"
-        >
+<img src="IMG_5404.jpeg"
+alt="Mukul Profile"
+class="profile-image">
 
-        <div class="identity">
-            <h2>Mukul <span class="verified">✓</span></h2>
-            <p>Cricket &amp; Tennis Match Analysis</p>
-        </div>
+<div class="identity">
+<h2>Mukul ✓</h2>
+<p>Cricket &amp; Tennis Match Analysis</p>
+</div>
 
-        <div class="community">
-            🏆 50K+ Community &nbsp;•&nbsp; Daily Insights
-        </div>
+<div class="community">
+🏆 50K+ Community &nbsp;•&nbsp; Daily Insights
+</div>
 
-        <p class="disclaimer">
-            For informational &amp; educational purposes only
-        </p>
+<p class="disclaimer">
+For informational &amp; educational purposes only
+</p>
 
-        <!-- TELEGRAM JOIN LINK -->
-        <a class="join"
-           href="https://t.me/+FLs6oRcGkFU2Y2Zl"
-           target="_blank"
-           rel="noopener noreferrer">
+<a class="join"
+href="https://t.me/+FLs6oRcGkFU2Y2Zl"
+target="_blank"
+rel="noopener noreferrer">
 
-            <span class="telegram">
-                <svg viewBox="0 0 24 24">
-                    <path d="M21.7 4.3 18.5 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6 13.5l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.4 3c.9-.3 1.7.2 1.3 1.3Z"/>
-                </svg>
-            </span>
+<span class="telegram">
+<svg viewBox="0 0 24 24">
+<path d="M21.7 4.3 18.5 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6 13.5l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.4 3c.9-.3 1.7.2 1.3 1.3Z"/>
+</svg>
+</span>
 
-            <span class="join-text">
-                <strong>JOIN TELEGRAM NOW</strong>
-                <small>Daily Match Analysis • Free</small>
-            </span>
+<span class="join-text">
+<strong>JOIN TELEGRAM NOW</strong>
+<small>Daily Match Analysis • Free</small>
+</span>
 
-            <span class="arrow">›</span>
-        </a>
+<span class="arrow">›</span>
+</a>
 
-        <div class="live">
-            🔥 LIVE: Next Match Preview Ready • Join Now for Instant Alerts!
-        </div>
+<div class="live">
+🔥 LIVE: Next Match Preview Ready • Join Now for Instant Alerts!
+</div>
 
-        <section class="learn">
-            <h3>What You Will Learn</h3>
-            <ul>
-                <li>How to Read Pitch Report</li>
-                <li>Pre-Match Analysis Method</li>
-                <li>Team Form &amp; Conditions</li>
-            </ul>
-        </section>
+<section class="learn">
+<h3>What You Will Learn</h3>
+<ul>
+<li>How to Read Pitch Report</li>
+<li>Pre-Match Analysis Method</li>
+<li>Team Form &amp; Conditions</li>
+</ul>
+</section>
 
-        <footer>
-            <a href="#">Privacy Policy</a>
-            &nbsp; | &nbsp;
-            <a href="#">Advertiser</a>
-            <span class="copy">© 2026 Mukul</span>
-        </footer>
+<footer>
+<a href="#">Privacy Policy</a>
+&nbsp; | &nbsp;
+<a href="#">Advertiser</a>
+<span class="copy">© 2026 Mukul</span>
+</footer>
 
-    </section>
-
+</section>
 </main>
 
 </body>
